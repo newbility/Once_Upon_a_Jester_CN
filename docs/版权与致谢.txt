@@ -11,11 +11,12 @@ Once Upon a Jester 简体中文汉化
 差分工具：xdelta3 3.2.2，Apache License 2.0。其 BLAKE3、XZ 等组件许可一并列于 licenses 目录。
 资源研究与回填工具：UndertaleModTool 0.9.2.0（开发使用，不在玩家包中分发）。
 
-上述第三方许可仅适用于各自组件，不改变原游戏或汉化文本的权利归属。未另行授权汉化文本再分发或商业使用。
+上述第三方许可仅适用于各自组件，不改变原游戏或汉化文本的权利归属。中文译文采用 CC BY-NC-SA 4.0（https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans），适用范围仅为译文。
+
 
 版权与免责声明
 
 1. 本补丁仅供学习与交流使用，不得用于任何商业用途，请在已购买正版游戏的前提下使用。
-2. 游戏文本及资源的版权归开发者/发行商所有；中文译文沿用本项目使用约定：仅供学习与交流使用，未经另行授权不得再分发或商业使用；字体使用 Source Han Sans SC Regular（思源黑体 SC Regular）2.005，遵循 SIL Open Font License 1.1。如有侵权，请联系移除。
+2. 游戏文本及资源的版权归开发者/发行商所有；中文译文采用CC BY-NC-SA 4.0 协议；字体使用 Source Han Sans SC Regular（思源黑体 SC Regular）2.005，遵循 SIL Open Font License 1.1。如有侵权，请联系移除。
 3. 本汉化包为非官方汉化程序，对于使用汉化包而造成的任何损失，本人不负任何责任。
 4. 您肯定已经详细阅读并已理解本协议，并同意严格遵守免责声明的各条款和条件。如不同意，请勿使用。
